@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oli Ahmed | AI/ML Engineer</title>
+  <link rel="icon" type="image/x-icon" href="https://img.icons8.com/fluency/48/artificial-intelligence.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">&lt;OA /&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-image-wrapper">
+        <div class="hero-image-ring"></div>
+        <img src="assets/images/profile.jpeg" alt="Oli Ahmed" class="hero-image" />
+      </div>
+      <h1 class="hero-title">
+        <span class="greeting">Hello, I'm</span>
+        <span class="name">Oli Ahmed</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span class="typing-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-description">
+        AI/ML Engineer building production-grade intelligent systems — LLMs, RAG pipelines, AI agents, and voice-enabled SaaS platforms for global clients.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </a>
+        <a href="https://linkedin.com/in/oli-ahmed-ai/" target="_blank" class="btn btn-icon" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/oli1971-ewu" target="_blank" class="btn btn-icon" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="1">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Year Exp.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Clients</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            AI/ML Engineer with hands-on experience building production-grade AI systems — 
+            LLM-powered applications, RAG-based chatbots, AI agents, OCR-driven automation, 
+            voice-enabled SaaS platforms, and clinical AI solutions.
+          </p>
+          <p>
+            Skilled in LLM APIs, vector databases, model fine-tuning, multi-modal AI, and scalable 
+            ML pipelines. Proven ability to deliver end-to-end AI solutions for international 
+            B2B and B2P clients.
+          </p>
+          <div class="about-tags">
+            <span>RAG Systems</span><span>LLMs & Gen AI</span>
+            <span>AI Agents</span><span>Computer Vision</span>
+            <span>Voice AI</span><span>ML Pipelines</span>
+          </div>
+        </div>
+        <div class="about-info">
+          <div class="info-card">
+            <div class="info-item">
+              <i class="fas fa-user-graduate"></i>
+              <div><strong>Degree</strong><span>BSc in CSE</span></div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><strong>Location</strong><span>West Rampura, Dhaka</span></div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div><strong>Email</strong><span>oli.niloy1971@gmail.com</span></div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-language"></i>
+              <div><strong>Languages</strong><span>Bengali, English</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3><i class="fas fa-brain"></i> LLMs & Gen AI</h3>
+          <div class="skill-tags">
+            <span>LLM APIs</span><span>Model Fine Tuning</span>
+            <span>Prompt Engineering</span><span>LLM Orchestration</span>
+            <span>RAG Systems</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-database"></i> Vector & Databases</h3>
+          <div class="skill-tags">
+            <span>Pinecone</span><span>Vector Embeddings</span>
+            <span>Semantic Search</span><span>MySQL</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-robot"></i> AI Agents & Automation</h3>
+          <div class="skill-tags">
+            <span>Multi-Agent Systems</span><span>Conversational AI</span>
+            <span>Workflow Automation</span><span>OCR Pipelines</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-microchip"></i> ML & Computer Vision</h3>
+          <div class="skill-tags">
+            <span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span>
+            <span>Google Vision API</span><span>Multi-modal AI</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-microphone"></i> Voice AI</h3>
+          <div class="skill-tags">
+            <span>Speech-to-Text</span><span>Text-to-Speech</span>
+            <span>ElevenLabs</span><span>Twilio</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3><i class="fas fa-tools"></i> Professional</h3>
+          <div class="skill-tags">
+            <span>B2B/B2P Client Handling</span><span>Requirements Analysis</span>
+            <span>Solution Architecture</span><span>End-to-End Delivery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">July 2025 — Present</div>
+          <div class="timeline-content">
+            <h3>Junior AI/ML Engineer</h3>
+            <h4>Join Venture AI, Mohakhali, Dhaka</h4>
+            <ul>
+              <li>Design and develop end-to-end AI/ML solutions for international B2B and B2P clients</li>
+              <li>Build LLM-powered systems using LLM APIs and model fine-tuning</li>
+              <li>Implement production-grade RAG architectures and vector search pipelines with Pinecone</li>
+              <li>Develop custom OCR pipelines and multimodal AI systems using Google Vision API</li>
+              <li>Build AI agents and voice-based automation systems using ElevenLabs and Twilio</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">May 2025 — July 2025</div>
+          <div class="timeline-content">
+            <h3>Trainee AI/ML Developer</h3>
+            <h4>Join Venture AI, Mohakhali, Dhaka</h4>
+            <ul>
+              <li>Developed foundational AI/ML modules and contributed to live client projects</li>
+              <li>Assisted in designing LLM-driven pipelines and RAG-based prototypes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-badge">Clinical AI</div>
+          <h3>Multi-Modal Medical AI & Automated Clinical Charting</h3>
+          <p>LLM orchestration pipeline (Claude, GPT-4o) with dynamic prompt injection for specialty-specific clinical reasoning. Multi-modal RAG with Pinecone and zero-hallucination medical coding (CPT/ICD-10).</p>
+          <div class="project-tech">
+            <span>Claude</span><span>GPT-4o</span><span>Pinecone</span><span>RAG</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-badge">RAG</div>
+          <h3>RAG-Based Medical AI for Doctors</h3>
+          <p>RAG-based Agent using LLM APIs and Pinecone with citation extraction from knowledge bases and medical journals for accurate clinical decision support.</p>
+          <div class="project-tech">
+            <span>RAG</span><span>LLM API</span><span>Pinecone</span><span>Healthcare</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-badge">OCR</div>
+          <h3>Construction Material Takeoff & Cost Estimation</h3>
+          <p>Automated material quantity takeoff from construction PDFs using custom OCR, Google Vision API, OpenAI and Gemini APIs for accurate cost estimation.</p>
+          <div class="project-tech">
+            <span>OCR</span><span>Google Vision</span><span>OpenAI</span><span>Gemini</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-badge">Voice AI</div>
+          <h3>AI Receptionist Agent & Booking Automation SaaS</h3>
+          <p>Voice-enabled AI receptionist using ElevenLabs, Twilio, and OpenAI. Customer segmentation via clustering for targeted marketing automation.</p>
+          <div class="project-tech">
+            <span>ElevenLabs</span><span>Twilio</span><span>OpenAI</span><span>SaaS</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-badge">Deep Learning</div>
+          <h3>Chicken Diseases Detection Using Deep Learning</h3>
+          <p>Capstone project — built custom image dataset, trained FFNN, VGG16, and DenseNet201 models to classify chicken health from images with high accuracy.</p>
+          <div class="project-tech">
+            <span>VGG16</span><span>DenseNet201</span><span>TensorFlow</span><span>Keras</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+        <div class="project-card">
+          <div class="project-badge">Geospatial AI</div>
+          <h3>Slum Detection from Satellite Images</h3>
+          <p>Classified slum vs. non-slum areas using Random Forest with six image-derived spatial features for urban planning and socioeconomic analysis.</p>
+          <div class="project-tech">
+            <span>Random Forest</span><span>Feature Engineering</span><span>GIS</span>
+          </div>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education & <span class="gradient-text">Achievements</span></h2>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>BSc in Computer Science & Engineering</h3>
+          <span class="edu-meta">East West University — 2025</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <h3>Higher Secondary Certificate (HSC) — Science</h3>
+          <span class="edu-meta">Dhaka Imperial College — 2019</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <h3>Secondary School Certificate (SSC) — Science</h3>
+          <span class="edu-meta">Rajdhani Ideal School — 2017</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Event Management (ICCB)</h3>
+          <span class="edu-meta">19th Dhaka Intl. Textile & Garment Machinery Exhibition</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>I'm currently open to AI/ML Engineer roles and freelance opportunities. Let's build something intelligent together.</p>
+          <div class="contact-details">
+            <a href="mailto:oli.niloy1971@gmail.com"><i class="fas fa-envelope"></i> oli.niloy1971@gmail.com</a>
+            <a href="tel:01811681167"><i class="fas fa-phone"></i> +880 1811-681167</a>
+            <a href="https://linkedin.com/in/oli-ahmed-ai/" target="_blank"><i class="fab fa-linkedin"></i> linkedin.com/in/oli-ahmed-ai/</a>
+            <a href="https://github.com/oli1971-ewu" target="_blank"><i class="fab fa-github"></i> github.com/oli1971-ewu</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <input type="text" placeholder="Subject" />
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 Oli Ahmed. Built with <i class="fas fa-heart"></i> for AI.</p>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/oli-ahmed-ai/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/oli1971-ewu" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:oli.niloy1971@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
